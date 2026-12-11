@@ -208,6 +208,30 @@ const Home = () => {
               <h3>Research Paper Writing</h3>
               <p>Scientifically sound, well-cited, and journal-compliant research papers.</p>
             </div>
+            <div className="service-card">
+              <h3>Admission Proposal</h3>
+              <p>Professionally structured admission proposals that communicate your research goals clearly.</p>
+            </div>
+            <div className="service-card">
+              <h3>Research Proposal & Synopsis</h3>
+              <p>Clear, focused proposals and synopses with strong objectives and methodology.</p>
+            </div>
+            <div className="service-card">
+              <h3>Thesis Writing</h3>
+              <p>End-to-end thesis writing support, from planning and drafting to final submission.</p>
+            </div>
+            <div className="service-card">
+              <h3>Dissertation</h3>
+              <p>Comprehensive dissertation guidance aligned with academic standards and requirements.</p>
+            </div>
+            <div className="service-card">
+              <h3>Proofreading</h3>
+              <p>Detailed proofreading to improve clarity, grammar, formatting, and academic style.</p>
+            </div>
+            <div className="service-card">
+              <h3>Publication Assistance</h3>
+              <p>Expert support for journal selection, manuscript preparation, submission, and revision.</p>
+            </div>
           </div>
         </div>
       </section>

@@ -45,48 +45,6 @@ function AppWrapper() {
     return () => clearTimeout(loaderTimer);
   }, []);
 
-  useEffect(() => {
-    var Tawk_API = window.Tawk_API || {};
-    var Tawk_LoadStart = new Date();
-    var s1 = document.createElement("script");
-    s1.async = true;
-    s1.src = 'https://embed.tawk.to/68309fd28169ba190d611f04/1iruv0jvh';
-    s1.charset = 'UTF-8';
-    s1.setAttribute('crossorigin', '*');
-
-    s1.onload = function () {
-      if (window.Tawk_API) {
-        const isMobile = window.innerWidth <= 768;
-        if (!isMobile) {
-          window.Tawk_API.customStyle = {
-            visibility: {
-              desktop: {
-                position: 'br',
-                xOffset: 20,
-                yOffset: 20
-              }
-            },
-            zIndex: 1000,
-            widget: {
-              shadow: '0 4px 20px rgba(0, 0, 0, 0.25)',
-              border: '1px solid rgba(255, 255, 255, 0.2)'
-            },
-            bubble: {
-              shadow: '0 4px 20px rgba(0, 0, 0, 0.25)'
-            }
-          };
-        }
-      }
-    };
-
-    document.body.appendChild(s1);
-    return () => {
-      if (document.body.contains(s1)) {
-        document.body.removeChild(s1);
-      }
-    };
-  }, []);
-
   return (
     <>
       {loading ? (
